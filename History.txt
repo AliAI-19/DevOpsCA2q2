@@ -1,0 +1,586 @@
+    1  cd devopsWeek1-pract
+    2  git status
+    3  git branch -a
+    4  git remote -v
+    5  git pull origin main
+    6  git log --oneline --decorate
+    7  clear
+    8  git branch --show-current
+    9  git switch -c CR101
+   10  git branch
+   11  nano cr101.sh
+   12  cat cr101.sh
+   13  bash cr101.sh
+   14  git status
+   15  git add cr101.sh
+   16  git status
+   17  git commit -m "cr101"
+   18  git push -u origin CR101
+   19  git status
+   20  git branch -vv
+   21  git log --oneline --decorate
+   22  git switch main
+   23  git branch --show-current
+   24  git switch -c CR102
+   25  git branch
+   26  nano cr102.sh
+   27  cat cr102.sh
+   28  bash cr102.sh
+   29  git status
+   30  #git add cr102.sh
+   31  git commit -m "cr102"
+   32  git push -u origin CR102
+   33  git status
+   34  git branch -vv
+   35  git log --oneline --decorate
+   36  git add cr102.sh
+   37  git status
+   38  git commit -m "cr102"
+   39  git push
+   40  git status
+   41  git branch -vv
+   42  git log --oneline --decorate
+   43  clear
+   44  git switch main
+   45  git pull origin main
+   46  git status
+   47  ls
+   48  git log --oneline --decorate
+   49  git branch --show-current
+   50  git status
+   51  ls
+   52  git log --oneline --decorate --graph
+   53  git merge CR102
+   54  git push origin main
+   55  git push origin --delete CR102
+   56  git branch -a
+   57  git status
+   58  ls
+   59  clear
+   60  git push origin --delete CR101
+   61  git branch -a
+   62  git branch -d CR101
+   63  git branch -d CR102
+   64  git branch -a
+   65  git log --oneline --decorate --graph
+   66  git push origin --delete CR101
+   67  git branch -a
+   68  git fetch --prune
+   69  git branch -a
+   70  git remote prune origin
+   71  git fetch --prune
+   72  git branch -a
+   73  clear
+   74  git checkout -b CR201
+   75  nano cr201.sh
+   76  bash cr201.sh
+   77  cat cr201.sh
+   78  nano cr201.sh
+   79  cat cr201.sh
+   80  git add cr201.sh
+   81  git commit -m "CR201 practice"
+   82  git push -u origin CR201
+   83  git checkout main
+   84  git merge CR201
+   85  git push origin main
+   86  git push origin --delete CR102
+   87  git push origin --delete CR201
+   88  git branch -d CR201
+   89  git branch -a
+   90  git status
+   91  ls
+   92  git log --oneline --decorate --graph
+   93  clear
+   94  cd ~/devops/pract
+   95  mkdir week4
+   96  cd week4
+   97  git clone git@github.com:AliAI-19/devopsProjPractice.git
+   98  cd devopsProjPractice
+   99  git status
+  100  git branch --show-current
+  101  ls
+  102  cd devop
+  103  cd devops
+  104  ls
+  105  cd pract
+  106  ls
+  107  cd week4
+  108  ls
+  109  clear
+  110  ls
+  111  cd devopsProjPractice
+  112  ls
+  113  clear
+  114  pwd
+  115  git status
+  116  nano count1.sh
+  117  nano count2.sh
+  118  nano count3.sh
+  119  nano count4.sh
+  120  nano count5.sh
+  121  nano count6.sh
+  122  nano count7.sh
+  123  nano count8.sh
+  124  nano count9.sh
+  125  nano count10.sh
+  126  ls
+  127  bash count1.sh
+  128  git status
+  129  git add .
+  130  git status
+  131  git commit -m "Add 10 count scripts"
+  132  git push -u origin main
+  133  git status
+  134  git log --oneline
+  135  clear
+  136  nano count10.sh
+  137  bash count1.sh
+  138  git add count10.sh
+  139  git commit -m "fixes #12"
+  140  git push
+  141  git log --oneline
+  142  cd ~/devops/pract
+  143  ls
+  144  mkdir -p week5/v1
+  145  ls
+  146  cd week5
+  147  ls
+  148  cd v
+  149  cd v1
+  150  git clone git@github.com:AliAI-19/devopsProjPractice.git
+  151  cd devopsProjPractice
+  152  git status
+  153  git branch --show-current
+  154  git log --oneline
+  155  git switch -c ONE-V1
+  156  git branch
+  157  cd
+  158  cd ~/devops/pract/week5
+  159  mkdir v2
+  160  git clone git@github.com:AliAI-19/devopsProjPractice.git
+  161  cd devopsProjPractice
+  162  git status
+  163  git branch --show-current
+  164  git switch -c ONE-V2
+  165  git branch
+  166  clear
+  167  cd ~/devops/pract/week5
+  168  mv devopsProjPractice v2/
+  169  cd ~/devops/pract/week5/v1/devopsProjPractice
+  170  pwd
+  171  git branch --show-current
+  172  cd ~/devops/pract/week5/v2/devopsProjPractice
+  173  pwd
+  174  git branch --show-current
+  175  ls
+  176  cd ..
+  177  cdv1
+  178  cd v1
+  179  clear
+  180  cd ~/devops/pract/week5/v1/devopsProjPractice
+  181  git branch --show-current
+  182  cat count1.sh
+  183  nano count1.sh
+  184  bash count1.sh
+  185  git status
+  186  git add count1.sh
+  187  git commit -m "Change count1 to ONE(1)"
+  188  git push -u origin ONE-V1
+  189  git status
+  190  cd ~/devops/pract/week5/v2/devopsProjPractice
+  191  clear
+  192  git branch --show-current
+  193  cat count1.sh
+  194  nano count1.sh
+  195  bash count1.sh
+  196  git status
+  197  git add count1.sh
+  198  git commit -m "Change count1 to 1(ONE)"
+  199  git push -u origin ONE-V2
+  200  git status
+  201  cd ~/devops/pract/week5
+  202  mkdir mergeTest
+  203  cd mergeTest
+  204  git clone git@github.com:AliAI-19/devopsProjPractice.git
+  205  cd devopsProjPractice
+  206  git status
+  207  git branch --show-current
+  208  git branch -a
+  209  git fetch origin
+  210  git branch -a
+  211  clear
+  212  git branch --show-current
+  213  git status
+  214  git merge origin/ONE-V1
+  215  cat count1.sh
+  216  git status
+  217  git log --oneline --decorate --graph
+  218  git push origin main
+  219  git status
+  220  clear
+  221  git merge origin/ONE-V2
+  222  git status
+  223  cat count1.sh
+  224  nano count1.sh
+  225  cat count1.sh
+  226  git add count1.sh
+  227  git status
+  228  git commit -m "Resolve count1 merge conflict"
+  229  git push origin main
+  230  git status
+  231  cat count1.sh
+  232  git log --oneline --decorate --graph
+  233  clear
+  234  ls
+  235  cd devops
+  236  ls
+  237  cd co
+  238  ls
+  239  cd x00228175
+  240  cd X00228175
+  241  clear
+  242  ls
+  243  cd ..
+  244  clear
+  245  ls
+  246  mkdir monday
+  247  clear
+  248  git clone git@github.com:pearse1104/CA1-MONDAY.git
+  249  ls
+  250  cd CA1-MONDAY
+  251  ls
+  252  clear
+  253  ls
+  254  clear
+  255  ls
+  256  bash runme.txt
+  257  ls
+  258  cat me.txt
+  259  ls
+  260  cd devops
+  261  ls
+  262  cd co
+  263  ls
+  264  git clone git@github.com:AliAI-19/devopsCA1.git
+  265  clear
+  266  ls
+  267  cd devopsCA1
+  268  ls
+  269  clear
+  270  ls
+  271  ls
+  272  cd ..
+  273  ls
+  274  cd devopsCA1
+  275  clear
+  276  cp runme.txt devopsCA1
+  277  cp me.txt devopsCA1
+  278  ls
+  279  ls
+  280  cd ..
+  281  ls
+  282  CA1-MONDAY
+  283  cd CA1-MONDAY
+  284  l
+  285  cd devopsCA1
+  286  cat devopsCA1
+  287  cd x00228175
+  288  clear
+  289  ls
+  290  rm devopsCA1
+  291  ls
+  292  clear
+  293  ls
+  294  cd devops
+  295  ls
+  296  cd co
+  297  ls
+  298  cd devopsCA1
+  299  ls
+  300  mv runme.txt devopsCA1
+  301  ls
+  302  mv devopsCA1 runme.txt
+  303  ls
+  304  clear
+  305  ls
+  306  mkdir v
+  307  mkdir v1
+  308  cd v
+  309  touch h.txt
+  310  mv h1.txt v1
+  311  mv h.txt v1
+  312  ls
+  313  mv v1 h.txt
+  314  ls
+  315  mv v1 h.txt
+  316  mv ~/v1 h.txt
+  317  mv ~/v1/ h.txt
+  318  cd ..
+  319  ls
+  320  cd v1
+  321  pwd
+  322  cd ..
+  323  cd v
+  324  mv /home/x00228175/v1 h.txt
+  325  mv h.txt /home/x00228175/v1
+  326  ls
+  327  cd ..
+  328  cd v1
+  329  ls
+  330  cp h.txt /home/x00228175/v1
+  331  cp h.txt /home/x00228175/v
+  332  ls
+  333  cd ..
+  334  cdv
+  335  cd v
+  336  ls
+  337  pwd
+  338  cp runme.txt /home/x00228175/devops/co/devopsCA1
+  339  ls
+  340  cp me.txt /home/x00228175/devops/co/devopsCA1
+  341  ls
+  342  ls
+  343  clear
+  344  ls
+  345  git add .
+  346  git commit -m "Added two files"
+  347  git push -u origin
+  348  cd ..
+  349  ls
+  350  cd X00228175
+  351  clear
+  352  ls
+  353  cd devops
+  354  ls
+  355  cd co
+  356  ls
+  357  cd CA1-MONDAY
+  358  ls
+  359  pwd
+  360  cp runme.txt /home/x00228175/devops/co/X00228175
+  361  ls
+  362  bash runme.txt
+  363  ls
+  364  git add ..
+  365  git add .
+  366  git commit -m "Added the two copied files"
+  367  git push
+  368  git checkout -b ca1branch
+  369  ls
+  370  nano me.txt
+  371  clear
+  372  history
+  373  clear
+  374  history
+  375  mongosh --version
+  376  curl -4 -fsS https://api.ipify.org
+  377  mongosh "mongodb+srv://cluster0.9rwqnbk.mongodb.net/" --username x00228175_db_user
+  378  clear
+  379  mongosh "mongodb+srv://cluster0.9rwqnbk.mongodb.net/" --username x00228175_db_user
+  380  ls
+  381  clear
+  382  ls -l 01_setup.js 02_seed_data.js 03_business_queries.js
+  383  ls -l 01_setup.js 02_seed_data.js 03_business_queries.j
+  384  clear
+  385  cd CA2_ADB
+  386  mkdir CA"_ADB
+  387  mkdir CA2_ADB
+  388  cd CA2_ADB
+  389  mongosh "mongodb+srv://cluster0.9rwqnbk.mongodb.net/" --apiVersion 1 --username x00228175_db_user
+  390  mongosh "mongodb+srv://cluster0.9rwqnbk.mongodb.net/" --apiVersion 1 --username x00228175_db_user
+  391  curl -4 -s https://api.ipify.org; echo
+  392  clear
+  393  mongosh "mongodb+srv://cluster0.9rwqnbk.mongodb.net/" --apiVersion 1 --username x00228175_db_user
+  394  clear
+  395  ls
+  396  clear
+  397  gh auth status
+  398  gh repo view AliAI-19/lab9
+  399  ls
+  400  rm *.js
+  401  ls
+  402  cd devops
+  403  ls
+  404  mkdir ca2_pract
+  405  rn ca2_pract ca2p
+  406  mv ca2_pract ca2p
+  407  ls
+  408  clear
+  409  cd ca2p
+  410  pwd
+  411  ls -la
+  412  gh auth login
+  413  clear
+  414  gh auth status
+  415  gh repo view AliAI-19/lab9
+  416  gh repo create AliAI-19/lab9 --public
+  417  gh repo view AliAI-19/lab9 --json name,visibility --jq '.name, .visibility'
+  418  git clone git@github.com:AliAI-19/lab9.git
+  419  ls
+  420  cd lab9
+  421  ls
+  422  pwd
+  423  git status
+  424  git remote -v
+  425  git branch --show-current
+  426  gh label create EPIC --color 9900fa --description "Parent issue for Lab 9" --repo AliAI-19/lab9
+  427  gh label list --repo AliAI-19/lab9
+  428  gh issue create --repo AliAI-19/lab9   --title "do lab9"   --body "Complete Lab 9: Continuous Integration using GitHub Actions."   --label EPIC   --assignee AliAI-19
+  429  gh issue list --repo AliAI-19/lab9
+  430  gh issue create --repo AliAI-19/lab9 --title "create validate-data script" --body "Create and test validate-data.sh" --label enhancement --assignee AliAI-19
+  431  gh issue list
+  432  nano validate-data.sh
+  433  chmod +x validate-data.sh
+  434  cat validate-data.sh
+  435  ./validate-data.sh Ali 0871234567
+  436  ./validate-data.sh AlexanderChristopher 0871234567
+  437  bash validate-data.sh Ali 08712345678
+  438  gh issue create --repo AliAI-19/lab9 --title "create yaml test script" --body "Create GitHub Actions workflow to run three Bash tests." --label enhancement --assignee AliAI-19
+  439  gh issue list
+  440  mkdir -p .github/workflows
+  441  nano .github/workflows/basictests.yml
+  442  cat .github/workflows/basictests.yml
+  443  git add validate-data.sh .github/workflows/basictests.yml
+  444  git commit -m "Add Lab 9 basic tests"
+  445  git push -u origin main
+  446  gh run list --repo AliAI-19/lab9
+  447  cd ~/devops/ca2p && gh repo create AliAI-19/lab9-mock --public --clone
+  448  ls
+  449  cd lab9-mock
+  450  gh label create EPIC --color 9900fa
+  451  gh issue create --title "Finish my CI mock lab" --body "Build a Bash validator and test it with Github Actions." --label EPIC --assignee @me
+  452  nano validate-entry.sh
+  453  bash validate-entry.sh Ali 080
+  454  nano validate-entry.sh
+  455  bash validate-entry.sh Ali 080
+  456  nano validate-entry.sh
+  457  bash validate-entry.sh Ali 080
+  458  nano validate-entry.sh
+  459  bash validate-entry.sh Ali 080
+  460  nano validate-entry.sh
+  461  bash validate-entry.sh Ali 080
+  462  nano validate-entry.sh
+  463  bash validate-entry.sh ABCDEFGHIJKL 012345678
+  464  bash validate-entry.sh ABCDEFGHIJKLM 012345678
+  465  bash validate-entry.sh ABCDEFGHIJKL 0123456789
+  466  mkdir -p .github/workflows
+  467  nano .github/workflows/check.yml
+  468  cat -n .github/workflows/check.yml
+  469  nano .github/workflows/check.yml
+  470  jap
+  471  git add validate-entry.sh .github/workflows/check.yml
+  472  git commit -m "Add validator and CI checks"
+  473  git branch -m main && git push -u origin main
+  474  gh run list --branch main --limit 3
+  475  gh run list --branch main --limit 1 --json databaseId --jq '.[0].databaseId'
+  476  gh run view RUN_ID --log
+  477  gh run view 47719647070 --log
+  478  git switch -c test && nano validate-entry.sh
+  479  bash validate-entry.sh ABCDEFGHIJKLM 012345678
+  480  git add validate-entry.sh && git commit -m "Raise name limit to 18" && git push -u origin test
+  481  gh run list --branch test --limit 1
+  482  gh run list --branch test --limit 3
+  483  nano .github/workflows/check.yml
+  484  git add .github/workflows/check.yml && git commit -m "Update CI checks for the 18-character limit" && git push
+  485  cd ~/devops/ca2p && git clone git@github.com:AliAI-19/lab11.git && cd lab11 && nano index.html
+  486  mkdir -p .github/workflows
+  487  nano .github/workflows/cicd.yml
+  488  mkdir -p ~/devops/ca2 && cd ~/devops/ca2
+  489  pwd
+  490  ls -A
+  491  git --version
+  492  gh auth status
+  493  git config --get user.name
+  494  git config --get user.email
+  495  la
+  496  xs devops
+  497  cd devops
+  498  clear
+  499  cd ca2
+  500  ls
+  501  cd devops
+  502  ls
+  503  cd ca2
+  504  ls
+  505  clear
+  506  git clone git@github.com:pearse1104/devopsCA2q1.git
+  507  ls
+  508  cd devopsCA2q1
+  509  ls
+  510  cd ..
+  511  ls
+  512  cd devopsCA2q1
+  513  ls
+  514  cat cicd.yml
+  515  mkdir -p .github/workflows
+  516  mv ciCD.yml .github/workflows/
+  517  mv cicd.yml .github/workflows/
+  518  ls
+  519  cd ..
+  520  git clone git@github.com:AliAI-19/DevOpsCA2q1.git
+  521  ls
+  522  ls devopsCA2q1
+  523  cp index.html ../DevOpsCA2q1/
+  524  cd devopsCA2q1
+  525  cp index.html ../DevOpsCA2q1/
+  526  ls .github/workflows/
+  527  cp .github/workflows/ ../../DevOpsCA2q1/
+  528  cp .github/workflows/cicd.yml ../DevOpsCA2q1/
+  529  cd ..
+  530  cd ../DevOpsCA2q1/
+  531  cd DevOpsCA2q1
+  532  ls
+  533  git add . 
+  534  git commit -m "added two files to repo"
+  535  git push -u origin main
+  536  git branch
+  537  whoami > Me.txt
+  538  history > History.txt
+  539  git add .
+  540  git commit -m "added whoami file  and history"
+  541  git push
+  542  cd ..
+  543  ls
+  544  git clone git@github.com:pearse1104/devopsCA2q2.git
+  545  ls
+  546  cd devopsCA2q2
+  547  clear
+  548  cd ..
+  549  git clone git@github.com:AliAI-19/DevOpsCA2q2.git
+  550  ls
+  551  ls devopsCA2q2
+  552  cat bash-ci.yml
+  553  cd devopsCA2q2
+  554  cat bash-ci.yml
+  555  history
+  556  apt install fedora
+  557  clear
+  558  ls
+  559  mkdir -p .github/workflows
+  560  mv bash-ci.yml .github/workflows/
+  561  ls
+  562  cd ..
+  563  ls
+  564  cd devopsCA2q2
+  565  cp hello.sh index.html ../DevOpsCA2q2/
+  566  cd ..
+  567  DevOpsCA2q2
+  568  cd DevOpsCA2q2
+  569  ls
+  570  git add .
+  571  git commmit -m "added two files from pearse repo"
+  572  ls
+  573  git add hello.sh
+  574  git commmit -m "added two files from pearse repo"
+  575  git commit -m "added two files from pearse repo"
+  576  cd ..
+  577  cd devopsCA2q2
+  578  mv .github/workflows/bash-ci.yml ../../DevOpsCA2q2/
+  579  mv .github/workflows/bash-ci.yml ../DevOpsCA2q2/
+  580  cd ..
+  581  cd DevOpsCA2q2
+  582  git add .
+  583  git commit -m "added yml"
+  584  git push
+  585  whoami > Me.txt
+  586  history > History.txt
